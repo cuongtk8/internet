@@ -1,8 +1,10 @@
 # internet
 
+> **Note:** an old note, no longer maintained. WARP CLI commands may have changed since. Follow the rules of the network you are on.
+
 > Connect to the world | Setup VPN for Linux.
 
-I am really happy to share the mini project that I made within 5 minutes. My company network has blocked almost all internet services so I feel too hard to work with 100%. GitHub is not, Google services are the same and that is the reason I create this project.
+A small note on setting up the Cloudflare WARP client on Linux, with shell aliases to turn it on and off.
 
 ## Installation first
 
